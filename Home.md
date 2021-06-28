@@ -11,7 +11,7 @@ Welcome to the mentor-admin wiki!
 
 ### Your dev environment is ready. You may begin working on mentor-admin (among other repos) 
 
-1. Within your WSL terminal (e.g. ubuntu) clone the mentor-admin repository: https://github.com/mentorpal/mentor-admin.git
+1. Within your WSL terminal (e.g. ubuntu), clone the mentor-admin repository: https://github.com/mentorpal/mentor-admin.git
 2. You can view/edit code inside visual studio by executing this command from the mentor-admin root directory: $ code .
 
 ### After making changes to the repository and you would like to view/test your changes in the integrated app:
