@@ -8,7 +8,7 @@
 7. Download and install Visual Studio Code: https://code.visualstudio.com/
 8. Within visual studio, find the extensions tab in the left toolbar and search for and install "Remote - WSL"
 
-### Your dev environment is ready. You may begin working on mentor-admin (among other repos) 
+### Your dev environment is ready. You may begin working on mentor-admin
 
 1. Within your WSL terminal (e.g. ubuntu), clone the mentor-admin repository: https://github.com/mentorpal/mentor-admin.git
 2. You can view/edit code inside visual studio by executing this command from the mentor-admin root directory: $ code .
